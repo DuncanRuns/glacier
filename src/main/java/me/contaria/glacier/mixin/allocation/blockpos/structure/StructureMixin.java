@@ -8,6 +8,9 @@ import net.minecraft.world.WorldAccess;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 
+// REVIEW DONE
+// Could we not do the usual injections?
+
 @Mixin(Structure.class)
 public abstract class StructureMixin {
 

@@ -9,6 +9,9 @@ import org.spongepowered.asm.mixin.injection.At;
 import java.util.Collections;
 import java.util.Map;
 
+// REVIEW DONE
+// parameter `structureStarts` should probably just be `map`
+
 /**
  * Reduces allocation rate of unmodifiable map wrappers and empty iterators during world generation.
  */

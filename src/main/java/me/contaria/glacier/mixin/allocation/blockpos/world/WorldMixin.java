@@ -8,6 +8,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
 
+// REVIEW DONE
+// I feel like this one is really easy to do without overwrites but maybe epic maximum performance for these are
+// preferred?
+
 @Mixin(World.class)
 public abstract class WorldMixin {
 

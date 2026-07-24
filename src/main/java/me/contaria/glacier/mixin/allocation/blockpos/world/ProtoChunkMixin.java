@@ -6,6 +6,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+// REVIEW DONE
+// How much does this actually save on allocations vs the new overhead of checking equals?
+// Idk what's really going on in this method
+
 @Mixin(ProtoChunk.class)
 public abstract class ProtoChunkMixin {
 

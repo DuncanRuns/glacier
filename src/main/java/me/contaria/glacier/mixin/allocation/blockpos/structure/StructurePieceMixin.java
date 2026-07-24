@@ -22,6 +22,11 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.util.Set;
 
+// REVIEW DONE
+// Can't say I'm the biggest fan but sure
+// Would be nice to be able to reuse the vanilla code and replace the NEW in StructurePiece#addBlock
+// but I don't know how to pass a new parameter into an existing method without some threadlocal workarounds
+
 @Mixin(StructurePiece.class)
 public abstract class StructurePieceMixin {
 
