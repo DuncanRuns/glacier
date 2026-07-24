@@ -37,6 +37,18 @@ public abstract class BlueIceFeatureMixin {
         return mutable.get().set(pos, direction);
     }
 
+    @Inject(
+            method = "generate(Lnet/minecraft/world/ServerWorldAccess;Lnet/minecraft/world/gen/StructureAccessor;Lnet/minecraft/world/gen/chunk/ChunkGenerator;Ljava/util/Random;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/world/gen/feature/DefaultFeatureConfig;)Z",
+            at = @At(
+                    value = "INVOKE",
+                    target = "Lnet/minecraft/world/ServerWorldAccess;setBlockState(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z",
+                    ordinal = 0
+            )
+    )
+    private void createMutableBlockPos2(CallbackInfoReturnable<Boolean> cir, @Share("mutable2") LocalRef<BlockPos.Mutable> mutable2) {
+        mutable2.set(new BlockPos.Mutable());
+    }
+
     @Redirect(
             method = "generate(Lnet/minecraft/world/ServerWorldAccess;Lnet/minecraft/world/gen/StructureAccessor;Lnet/minecraft/world/gen/chunk/ChunkGenerator;Ljava/util/Random;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/world/gen/feature/DefaultFeatureConfig;)Z",
             at = @At(
@@ -44,7 +56,7 @@ public abstract class BlueIceFeatureMixin {
                     target = "Lnet/minecraft/util/math/BlockPos;add(III)Lnet/minecraft/util/math/BlockPos;"
             )
     )
-    private BlockPos useMutableBlockPos(BlockPos pos, int x, int y, int z, @Share("mutable") LocalRef<BlockPos.Mutable> mutable) {
-        return mutable.get().set(pos, x, y, z);
+    private BlockPos useMutableBlockPos2(BlockPos pos, int x, int y, int z, @Share("mutable2") LocalRef<BlockPos.Mutable> mutable2) {
+        return mutable2.get().set(pos, x, y, z);
     }
 }
