@@ -11,6 +11,9 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+// REVIEW DONE
+// Easy one to confirm in game as well which I did
+
 @Mixin(GlowstoneBlobFeature.class)
 public abstract class GlowstoneBlobFeatureMixin {
 

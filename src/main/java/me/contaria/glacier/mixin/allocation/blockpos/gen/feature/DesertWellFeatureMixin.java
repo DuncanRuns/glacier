@@ -11,6 +11,12 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+// REVIEW DONE
+// Honestly didn't really look hard into this one
+// I see there's only one blockPos variable and a spam of allocations on top of it, so this is really uncomplicated
+// despite the total amount of targets
+// Also the shape of the well is consistent and I checked a vanilla vs glacier and it was the same so im convinced
+
 @Mixin(DesertWellFeature.class)
 public abstract class DesertWellFeatureMixin {
 

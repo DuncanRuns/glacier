@@ -7,6 +7,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+// REVIEW DONE
+
 @Mixin(BasaltPillarFeature.class)
 public abstract class BasaltPillarFeatureMixin {
 
@@ -20,4 +22,9 @@ public abstract class BasaltPillarFeatureMixin {
     private BlockPos useMutableBlockPos(BlockPos.Mutable mutable, int x, int y, int z, @Local(ordinal = 2) BlockPos.Mutable mutable3) {
         return mutable3.set(mutable, x, y, z);
     }
+
+
+    // I think this would be turning mutable3.set(mutable.add(i, 0, j)) into mutable3.set(mutable3.set(mutable, i, 0, j))
+    // which is an improvement in terms of allocs, but would it be possible or productive to redirect the original
+    // mutable3.set into a no op?
 }

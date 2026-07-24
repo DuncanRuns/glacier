@@ -11,6 +11,9 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+// REVIEW DONE
+// https://github.com/contariaa/glacier/issues/1
+
 @Mixin(BlueIceFeature.class)
 public abstract class BlueIceFeatureMixin {
 

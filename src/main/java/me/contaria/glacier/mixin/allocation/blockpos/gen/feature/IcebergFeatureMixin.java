@@ -11,6 +11,8 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+// REVIEW DONE
+
 @Mixin(IcebergFeature.class)
 public abstract class IcebergFeatureMixin {
 
@@ -32,6 +34,8 @@ public abstract class IcebergFeatureMixin {
     private BlockPos useMutableBlockPos(BlockPos pos, int x, int y, int z, @Share("mutable") LocalRef<BlockPos.Mutable> mutable) {
         return mutable.get().set(pos, x, y, z);
     }
+
+    // maybe n/e/s/w/u allocations can be removed with a mutable2 if desired
 
     @Redirect(
             method = "isAirBelow",

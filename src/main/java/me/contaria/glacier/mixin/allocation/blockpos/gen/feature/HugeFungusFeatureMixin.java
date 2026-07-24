@@ -9,6 +9,8 @@ import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+// REVIEW DONE
+
 @Mixin(HugeFungusFeature.class)
 public abstract class HugeFungusFeatureMixin {
 

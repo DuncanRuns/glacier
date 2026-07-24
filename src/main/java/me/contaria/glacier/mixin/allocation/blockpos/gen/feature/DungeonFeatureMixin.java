@@ -10,6 +10,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+// REVIEW DONE
+
 @Mixin(DungeonFeature.class)
 public abstract class DungeonFeatureMixin {
 
@@ -32,6 +34,8 @@ public abstract class DungeonFeatureMixin {
         return mutable.get().set(pos, x, y, z);
     }
 
+    // this one's a little more dangerous than others but the reuse is on the last usage of blockPos2 before completely
+    // overriden on the next iteration so thats alright
     @Redirect(
             method = "generate(Lnet/minecraft/world/ServerWorldAccess;Lnet/minecraft/world/gen/StructureAccessor;Lnet/minecraft/world/gen/chunk/ChunkGenerator;Ljava/util/Random;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/world/gen/feature/DefaultFeatureConfig;)Z",
             at = @At(
@@ -54,4 +58,6 @@ public abstract class DungeonFeatureMixin {
     private BlockPos useMutableBlockPos(int x, int y, int z, @Share("mutable") LocalRef<BlockPos.Mutable> mutable) {
         return mutable.get().set(x, y, z);
     }
+
+    // blockPos3.offset missed? doesnt break anything obviously but seems like a job for a mutable2
 }
