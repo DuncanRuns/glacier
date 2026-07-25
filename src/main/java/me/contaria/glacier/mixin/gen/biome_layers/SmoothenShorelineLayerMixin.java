@@ -7,6 +7,8 @@ import net.minecraft.world.biome.layer.util.LayerRandomnessSource;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 
+// REVIEW DONE
+
 @Mixin(SmoothenShorelineLayer.class)
 public abstract class SmoothenShorelineLayerMixin {
 

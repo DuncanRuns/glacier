@@ -14,6 +14,8 @@ import org.spongepowered.asm.mixin.*;
 
 import static net.minecraft.world.biome.layer.BiomeLayers.*;
 
+// REVIEW DONE
+
 @Mixin(AddHillsLayer.class)
 public abstract class AddHillsLayerMixin implements MergingLayer, NorthWestCoordinateTransformer {
 

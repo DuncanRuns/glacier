@@ -14,6 +14,9 @@ import org.jetbrains.annotations.NotNull;
 import java.util.*;
 import java.util.function.Predicate;
 
+// REVIEW DONE
+// Some tests could be nice
+
 /**
  * Minecraft stores the list of blocks in a structure as a list of {@link Structure.StructureBlockInfo}'s.
  * Since a lot of blocks only differ in their position, we can compress this data into a paletted view.

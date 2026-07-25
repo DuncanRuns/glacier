@@ -11,6 +11,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
 
+// REVIEW DONE
+
 @Mixin(AddEdgeBiomesLayer.class)
 public abstract class AddEdgeBiomesLayerMixin implements CrossSamplingLayer {
 
@@ -89,6 +91,9 @@ public abstract class AddEdgeBiomesLayerMixin implements CrossSamplingLayer {
     @Shadow
     protected abstract boolean isBadlands(int id);
 
+
+    // Could @Redirect the BIOME.get(center) to return null and inject ordinal 0 of biome.getCategory() to run BIOME.get(center)
+    // But this method prolly hot so overwrite prolly good so hopefully not mod incompat 🙏
     /**
      * @author contaria
      * @reason Avoid expensive registry lookup if possible

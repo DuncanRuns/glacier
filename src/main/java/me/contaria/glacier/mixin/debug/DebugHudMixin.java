@@ -8,6 +8,9 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import java.util.List;
 
+// REVIEW DONE
+// We should probably remove for legal versions
+
 @Mixin(value = DebugHud.class, priority = 1500)
 public abstract class DebugHudMixin {
 

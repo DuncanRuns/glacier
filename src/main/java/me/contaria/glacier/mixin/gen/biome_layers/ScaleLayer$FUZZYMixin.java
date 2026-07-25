@@ -4,6 +4,8 @@ import net.minecraft.world.biome.layer.util.LayerSampleContext;
 import net.minecraft.world.biome.layer.util.LayerSampler;
 import org.spongepowered.asm.mixin.Mixin;
 
+// REVIEW DONE
+
 @Mixin(targets = "net/minecraft/world/biome/layer/ScaleLayer$1")
 public abstract class ScaleLayer$FUZZYMixin extends ScaleLayerMixin {
 
