@@ -12,9 +12,13 @@ import org.spongepowered.asm.mixin.injection.Coerce;
 
 import java.util.List;
 
+// REVIEW DONE
+// My IDE clearly doesn't like the @Coerce you are doing, pretty sure my stuff is updated, consider adding the suppress below
+
 @Mixin(Structure.class)
 public abstract class StructureMixin {
 
+    @SuppressWarnings("InvalidInjectorMethodSignature")
     @WrapOperation(
             method = "loadPalettedBlockInfo",
             at = @At(

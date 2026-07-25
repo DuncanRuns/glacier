@@ -14,6 +14,8 @@ import org.spongepowered.asm.mixin.Mutable;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 
+// REVIEW DONE
+
 @Mixin(Structure.StructureBlockInfo.class)
 public abstract class Structure$StructureBlockInfoMixin implements MutableStructureBlockInfo {
     @Shadow

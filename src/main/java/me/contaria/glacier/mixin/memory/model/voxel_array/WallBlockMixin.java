@@ -17,6 +17,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+// REVIEW DONE
+// https://github.com/contariaa/glacier/issues/3
+
 /**
  * Reuse the same shape instances for all wall blocks.
  */

@@ -13,6 +13,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import java.util.Collections;
 import java.util.List;
 
+// REVIEW DONE
+
 /**
  * Reuse the same {@link AnimationResourceMetadata} for the default animation metadata.
  */
