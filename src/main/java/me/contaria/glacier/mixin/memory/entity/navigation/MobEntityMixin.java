@@ -9,6 +9,8 @@ import net.minecraft.world.World;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
+// REVIEW DONE
+
 /**
  * Minecraft creates an {@link EntityNavigation} for every entity.
  * Because they are only used serverside, we return a dummy instance on the client instead.

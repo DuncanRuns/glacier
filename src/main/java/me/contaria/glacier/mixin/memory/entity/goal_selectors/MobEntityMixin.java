@@ -13,6 +13,8 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import java.util.function.Supplier;
 
+// REVIEW DONE
+
 /**
  * Minecraft creates two {@link GoalSelector}'s for every entity.
  * Because they are only used serverside, we return a dummy instance on the client instead.

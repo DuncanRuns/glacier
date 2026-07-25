@@ -13,6 +13,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 import java.util.Map;
 import java.util.function.Function;
 
+// REVIEW DONE
+
 /**
  * Minecraft unnecessarily creates an empty set for structures that aren't present in a chunk when getting structure references.
  * This optimization simply returns {@link LongSets#EMPTY_SET} instead to avoid creating and storing an empty entry.

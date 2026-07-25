@@ -15,6 +15,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 
 import java.util.Objects;
 
+// REVIEW DONE
+
 /**
  * Minecraft's chunks are built to lazily initialize ChunkSections, as seen in {@link WorldChunk#setBlockState}.
  * However, during surface generation all sections are initialized through {@link ProtoChunk#getSection}.

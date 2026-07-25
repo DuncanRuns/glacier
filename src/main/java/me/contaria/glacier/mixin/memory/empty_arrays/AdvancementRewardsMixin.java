@@ -7,6 +7,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
+// REVIEW DONE
+// Wouldn't this work as one @ModifyVariable without the ordinal = x
+
 @Mixin(AdvancementRewards.class)
 public abstract class AdvancementRewardsMixin {
 
