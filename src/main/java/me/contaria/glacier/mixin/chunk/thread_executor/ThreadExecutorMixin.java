@@ -6,6 +6,9 @@ import net.minecraft.util.thread.ThreadExecutor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
+// REVIEW DONE
+// dont even know what unparking a thread does but sounds worth it to skip
+
 /**
  * During chunk future generation, the {@link MinecraftServer} queues {@link Runnable}'s while running tasks.
  * Since we know the thread isn't parked, we can skip the call to unpark it.

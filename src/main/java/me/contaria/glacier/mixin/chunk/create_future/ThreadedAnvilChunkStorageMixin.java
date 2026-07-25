@@ -21,6 +21,8 @@ import java.util.List;
 import java.util.concurrent.CompletableFuture;
 import java.util.function.IntFunction;
 
+// REVIEW DONE
+
 @Mixin(ThreadedAnvilChunkStorage.class)
 public abstract class ThreadedAnvilChunkStorageMixin {
 
@@ -47,6 +49,10 @@ public abstract class ThreadedAnvilChunkStorageMixin {
         return i -> statuses[i];
     }
 
+
+    // took me a sec to realize where the second half of the method went (it was just lambda method_17215, whatever the
+    // fuck that does)
+    // lgtm
     /**
      * @author contaria
      * @reason Simplify and set initial capacity for list.

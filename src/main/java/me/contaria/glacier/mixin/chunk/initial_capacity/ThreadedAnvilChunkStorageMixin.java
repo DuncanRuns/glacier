@@ -9,6 +9,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+// REVIEW DONE
+
 /**
  * Because of their small initial size, chunk and entity sets are rehashed a lot during world load.
  * This optimization initializes these sets with reasonable initial capacity.
