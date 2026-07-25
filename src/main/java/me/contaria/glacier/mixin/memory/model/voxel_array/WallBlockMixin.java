@@ -79,6 +79,7 @@ public abstract class WallBlockMixin extends Block {
                                     .with(WallBlock.SOUTH_SHAPE, wallShape4);
                             builder.put(blockState.with(WallBlock.WATERLOGGED, Boolean.FALSE), shape);
                             builder.put(blockState.with(WallBlock.WATERLOGGED, Boolean.TRUE), shape);
+                            i++;
                         }
                     }
                 }
