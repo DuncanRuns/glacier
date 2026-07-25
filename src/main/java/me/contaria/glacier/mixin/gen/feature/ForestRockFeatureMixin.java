@@ -35,7 +35,7 @@ public abstract class ForestRockFeatureMixin extends Feature<ForestRockFeatureCo
             BlockPos mutable,
             ForestRockFeatureConfig config
     ) {
-        mutable = new BlockPos.Mutable(mutable.getX(), mutable.getY() - 1, mutable.getZ());
+        mutable = mutable.mutableCopy();
         while (mutable.getY() > 3) {
             ((BlockPos.Mutable) mutable).setY(mutable.getY() - 1);
             BlockState state = world.getBlockState(mutable);
@@ -65,7 +65,7 @@ public abstract class ForestRockFeatureMixin extends Feature<ForestRockFeatureCo
                 }
             }
 
-            ((BlockPos.Mutable) mutable).move(-(radius + 1) + random.nextInt(2 + radius * 2), random.nextInt(2), -(radius + 1) + random.nextInt(2 + radius * 2));
+            ((BlockPos.Mutable) mutable).move(-(radius + 1) + random.nextInt(2 + radius * 2), -random.nextInt(2), -(radius + 1) + random.nextInt(2 + radius * 2));
         }
 
         return true;
