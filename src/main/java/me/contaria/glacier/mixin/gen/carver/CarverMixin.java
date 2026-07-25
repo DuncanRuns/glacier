@@ -11,6 +11,8 @@ import org.spongepowered.asm.mixin.Shadow;
 
 import java.util.Set;
 
+// REVIEW DONE
+
 @Mixin(Carver.class)
 public abstract class CarverMixin {
 
@@ -20,6 +22,7 @@ public abstract class CarverMixin {
     @Shadow
     protected abstract boolean isOnBoundary(int minX, int maxX, int minZ, int maxZ, int x, int z);
 
+    // reason could also state the removal of the BlockPos.Mutable alloc in favor of getFluidState(III)
     /**
      * @author contaria
      * @reason Only look up fluid if section is marked as having any fluids

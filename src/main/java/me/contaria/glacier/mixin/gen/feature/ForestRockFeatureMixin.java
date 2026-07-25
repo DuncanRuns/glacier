@@ -15,6 +15,9 @@ import org.spongepowered.asm.mixin.Overwrite;
 
 import java.util.Random;
 
+// REVIEW DONE
+// https://github.com/contariaa/glacier/issues/2
+
 @Mixin(ForestRockFeature.class)
 public abstract class ForestRockFeatureMixin extends Feature<ForestRockFeatureConfig> {
 
@@ -35,6 +38,8 @@ public abstract class ForestRockFeatureMixin extends Feature<ForestRockFeatureCo
             BlockPos mutable,
             ForestRockFeatureConfig config
     ) {
+        // mutable = mutable.mutableCopy();?
+        // also make a new variable to avoid having to cast later in the method?
         mutable = new BlockPos.Mutable(mutable.getX(), mutable.getY() - 1, mutable.getZ());
         while (mutable.getY() > 3) {
             ((BlockPos.Mutable) mutable).setY(mutable.getY() - 1);

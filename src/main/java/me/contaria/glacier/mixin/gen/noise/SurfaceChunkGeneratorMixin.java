@@ -25,6 +25,10 @@ import org.spongepowered.asm.mixin.*;
 
 import java.util.List;
 
+// REVIEW DONE
+// Are traditional iterators really better? I can't imagine a reason the iterator versions would be worse
+// Not thoroughly reviewing as testing shows noise having vanilla parity
+
 @Mixin(SurfaceChunkGenerator.class)
 public abstract class SurfaceChunkGeneratorMixin extends ChunkGenerator {
 

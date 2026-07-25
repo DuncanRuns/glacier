@@ -20,6 +20,8 @@ import org.spongepowered.asm.mixin.Shadow;
 
 import java.util.Random;
 
+// REVIEW DONE
+
 @Mixin(BuriedTreasureGenerator.Piece.class)
 public abstract class BuriedTreasureGenerator$PieceMixin extends StructurePiece {
 
