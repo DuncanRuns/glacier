@@ -42,10 +42,7 @@
     "allocation.carver.CaveCarverMixin",
     "allocation.carver.RavineCarverMixin",
     "allocation.direction.AbstractRedstoneGateBlockMixin",
-    "allocation.direction.AffineTransformationsMixin",
     "allocation.direction.AmphibiousPathNodeMakerMixin",
-    "allocation.direction.BasicBakedModel$BuilderMixin",
-    "allocation.direction.BlockModelRendererMixin",
     "allocation.direction.BlueIceFeatureMixin",
     "allocation.direction.BuriedTreasureGenerator$PieceMixin",
     "allocation.direction.ConcretePowderBlockMixin",
@@ -133,6 +130,9 @@
     "memory.trim_lists.structure.StructureMixin"
   ],
   "client": [
+    "allocation.direction.AffineTransformationsMixin",
+    "allocation.direction.BasicBakedModel$BuilderMixin",
+    "allocation.direction.BlockModelRendererMixin",
     "allocation.direction.BakedQuadFactoryMixin",
     "allocation.direction.BlockModelRenderer$NeighborOrientationMixin",
     "allocation.direction.ChunkBuilder$BuiltChunkMixin",
